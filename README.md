@@ -1,12 +1,17 @@
-# Gold Pulse AI
+# AI Commodity Radar
 
-Live gold/silver/rupee rates, news, and an AI buy/wait/sell read.
+**Live site:** [ai-commodity-radar.vercel.app](https://ai-commodity-radar.vercel.app)
 
-Upload ALL files and folders to the TOP LEVEL of the GitHub repo (index.html on the first page),
-import the repo in Vercel, leave Build Command empty, click Deploy.
+AI Commodity Radar is a simple, real-time dashboard for tracking gold and silver prices alongside the market news that drives them.
 
-Keys: NOT in the code. In Vercel > Settings > Environment Variables add GEMINI_API_KEY and
-NEWSDATA_API_KEY (Production ticked), then Redeploy. The api/ files read them on the server.
+## What It Does
 
-Credit saving: Gemini answer shared for 60 minutes and cached 6 hours in each browser,
-cheapest models, max 2 tries. News shared/cached 30 minutes. Not financial advice.
+* **Live Metal Rates:** Tracks live international spot prices (USD) and estimated Indian retail rates (INR) for 24K/22K gold and silver, including import duties and GST.
+* **Rupee vs. Dollar:** Displays the current USD/INR exchange rate and shows how the rupee's movement impacts local metal prices.
+* **3-Month Trends:** Interactive charts showing 90-day price history in both INR and USD so you can spot highs, lows, and overall momentum.
+* **AI Market Read:** Uses AI to analyze price trends and recent headlines, summarizing the overall market mood and offering a clear buy, wait, or sell signal for both gold and silver.
+* **Curated Market News:** Filters the latest global headlines affecting precious metals by topic.
+
+---
+
+*Note: All rates and AI insights are for educational purposes only and are not financial advice.*
