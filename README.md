@@ -1,4 +1,4 @@
-# Gold Pulse AI
+# AI Commodity Radar
 
 Live gold/silver/rupee rates, news, and an AI buy/wait/sell read.
 
